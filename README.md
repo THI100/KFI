@@ -1,4 +1,4 @@
-# KFI — Kustodial Filesystem Integrity
+# KFI - Kustodial Filesystem Integrity
 
 > Local-first filesystem integrity and recovery system focused on security, recoverability, and user-controlled data protection.
 

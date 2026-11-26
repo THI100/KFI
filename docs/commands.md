@@ -64,3 +64,9 @@ Commands
   - What does: Removes files from the snapshot system.
   - Which arguments: files, a list of paths.
   - Walk through:
+    1. It needs to verify the path (see if the file is existent)
+    2. Hash (at 96 bits) the snapshot content to generate an blob name
+    3. Delete the hash/blob in the pseudo-save and tree structure file in ./vault/temp/unaudited_saves.
+    4. Delete the hash/blob from the db.
+    5. Delete the snapshot referent to the hash/blob.
+    6. Output the message of success or error.
