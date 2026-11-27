@@ -19,7 +19,7 @@ struct Removal {
 
 pub fn run(args: models::RemArgs) -> Result<(), Errors> {
     let alive = fs::canonicalize(read_store()?)?;
-    let saves_dir = alive.join(".vault/temp/unaudited_saves");
+    let saves_dir = alive.join(".vault/temp/unaudited_saves/tmp");
     let blobs_dir = alive.join(".vault/objects/blobs");
     if !saves_dir.is_dir() {
         return Err("The unaudited saves directory does not exist!".into());
