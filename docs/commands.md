@@ -53,7 +53,7 @@ Commands
     1. It needs to verify the path (see if the file is existent), in case the all bool is allowed, check all the folder content. X
     2. Check the ignored paths on .vaultbypass, and remove those from the path vector, note: The files tha were inserted optionally will ignore this part. X
     3. Create snapshots of all the files based on their paths. X
-    4. Hash (at 96 bits) the snapshot content to generate an blob name and store them into .vault/objects/blobs. X
+    4. Hash (at 128 bits) the snapshot content to generate an blob name and store them into .vault/objects/blobs. X
     5. Create an pseudo-save name based on the enviroment folder names, and a tree/folder sturcture copying the enviroment itself. X
     6. Add the blob references into the pseudo-save. X
     7. Save the pseudo-save in ./vault/temp/unaudited_saves. X
@@ -65,8 +65,15 @@ Commands
   - Which arguments: files, a list of paths.
   - Walk through:
     1. It needs to verify the path (see if the file is existent)
-    2. Hash (at 96 bits) the snapshot content to generate an blob name
-    3. Delete the hash/blob in the pseudo-save and tree structure file in ./vault/temp/unaudited_saves.
+    2. Hash (at 128 bits) the snapshot content to generate an blob name
+    3. Delete the hash/blob in the pseudo-save and tree structure file in ./.vault/temp/unaudited_saves.
     4. Delete the hash/blob from the db.
     5. Delete the snapshot referent to the hash/blob.
     6. Output the message of success or error.
+
+5. Save:
+  - What does: This saves /unaudited_saves/tmp into a custom blockchain included in .vault/
+  - Which arguments: message (string in ""), flags (marked by - or --).
+  - Walk through:
+    1.
+    2.

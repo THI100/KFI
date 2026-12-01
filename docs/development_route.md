@@ -3,10 +3,10 @@
 0.1:
   - Init: Concluded
   - Open: Concluded
-  - Add: Testing
-  - Remove: Under development
+  - Add: Concluded
+  - Remove: Concluded
+  - Save: Under development
   - Status
-  - Save
   - Log
   - Restore
   - Inspect
