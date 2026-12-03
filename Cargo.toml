@@ -5,7 +5,7 @@ members = [
     "kfi",
     "runner",
     "helper"
-]
+, "bcni"]
 default-members = ["kfi"]
 
 [workspace.package]
